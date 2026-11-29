@@ -33,3 +33,4 @@ elif gc_percentage == 78:
 else:
 	print ("GC content is 50% or lower")
 
+
