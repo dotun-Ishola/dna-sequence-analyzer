@@ -34,3 +34,21 @@ else:
 	print ("GC content is 50% or lower")
 
 
+dna_sequence = "ATGC"
+
+print ("A")
+print ("T")
+print ("G")
+print ("C")
+
+
+dna_sequence = "ATGC"
+
+for base in dna_sequence:
+        print (base)
+
+dna_sequence = "ATGCGTACGTTAGC"
+for base in "ATGC":
+	count = dna_sequence.count (base)
+	print (base, ":", count)
+
