@@ -25,11 +25,11 @@ gc_percentage = ((dna_sequence.count("G") + dna_sequence.count("C")) / len(dna_s
 
 print( "GC percentage:", gc_percentage)
 
-gc_percentage = 49
+gc_percentage = 55
 if gc_percentage > 70:
 	print ("High GC content")
-elif gc_percentage == 78:
-	print ("Absolutely 78% GC content")
+elif gc_percentage > 50:
+	print ("Moderate GC content")
 else:
 	print ("GC content is 50% or lower")
 
